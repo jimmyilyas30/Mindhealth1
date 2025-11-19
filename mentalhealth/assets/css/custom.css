@@ -1,0 +1,262 @@
+/* ============================================================
+   ========================= GLOBAL ===========================
+   ============================================================ */
+
+body {
+    background: linear-gradient(180deg, #E8EBFF 0%, #F4F3FF 40%, #FFFFFF 100%);
+    background-attachment: fixed;
+    font-family: 'Inter', sans-serif;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, h4 {
+    font-weight: 700;
+    color: #1F2937;
+}
+
+p, label {
+    color: #6B7280;
+}
+
+/* ============================================================
+   ================= SUPER MODERN HEADER ======================
+   ============================================================ */
+
+body:not(.dark-mode) .navbar {
+    background: linear-gradient(135deg, #6D83F2, #8EA8F8, #C4B5FD) !important;
+}
+
+body.dark-mode .navbar {
+    background: rgba(255,255,255,0.12) !important;
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(255,255,255,0.22);
+}
+
+/* Curve bawah */
+.navbar::after {
+    content: "";
+    position: absolute;
+    bottom: -28px;
+    left: 0;
+    width: 100%;
+    height: 28px;
+    background: #EEF2FF;
+    border-bottom-left-radius: 50% 100%;
+    border-bottom-right-radius: 50% 100%;
+    z-index: -1;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.6rem;
+    color: #ffffff !important;
+}
+
+body:not(.dark-mode) .nav-link {
+    color: #ffffff !important;
+}
+
+body.dark-mode .nav-link {
+    color: #e5e7eb !important;
+}
+
+.nav-link:hover {
+    transform: translateY(-2px);
+    color: #ffffff !important;
+}
+
+/* Underline */
+.nav-link::after {
+    content: "";
+    position: absolute;
+    bottom: -3px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background: white;
+    transition: 0.25s ease;
+}
+.nav-link:hover::after {
+    width: 100%;
+}
+
+
+
+/* ============================================================
+   ======================= MODERN CARDS =======================
+   ============================================================ */
+
+.card {
+    border: none !important;
+    border-radius: 16px;
+    box-shadow: 0px 6px 18px rgba(0,0,0,0.08);
+    transition: 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0px 8px 24px rgba(0,0,0,0.12);
+}
+
+.card-title {
+    font-weight: 600;
+    color: #1F2937;
+}
+
+
+
+/* ============================================================
+   ==================== EDUKASI — CLEAN CARD ==================
+   ============================================================ */
+
+.edu-card-clean {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+    transition: 0.25s ease;
+    text-align: center;
+}
+
+.edu-card-clean:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 28px rgba(0,0,0,0.12);
+}
+
+.edu-icon-clean {
+    width: 70px;
+    height: 70px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px auto;
+    font-size: 32px;
+    color: #4F46E5;
+}
+
+.bg-soft-purple { background: #EDEAFF; }
+.bg-soft-blue   { background: #E8F0FF; }
+.bg-soft-pink   { background: #FFE8F0; }
+
+.edu-desc {
+    color: #6B7280;
+    font-size: 0.95rem;
+    min-height: 60px;
+}
+
+.edu-link-clean {
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: 600;
+    color: #4F46E5;
+    text-decoration: none;
+}
+.edu-link-clean:hover {
+    color: #4338CA;
+    text-decoration: underline;
+}
+
+
+
+/* ============================================================
+   ==================== AESTHETIC ARTICLE =====================
+   ============================================================ */
+
+.article-aes {
+    max-width: 780px;
+    margin: auto;
+    padding: 50px 25px;
+}
+
+.aes-title {
+    font-size: 2.2rem;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    color: #1e1f23;
+}
+
+.aes-sub {
+    color: #7d7f88;
+    font-size: 1.05rem;
+    margin-bottom: 30px;
+}
+
+.aes-image {
+    width: 100%;
+    max-width: 320px;
+    display: block;
+    margin: 0 auto 30px;
+    filter: drop-shadow(0 4px 12px rgba(0,0,0,0.1));
+}
+
+.divider {
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(90deg, #a78bfa, #818cf8);
+    border-radius: 6px;
+    margin: 25px 0;
+}
+
+.aes-section-title {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #1e1f23;
+    margin-top: 25px;
+}
+
+.aes-text {
+    line-height: 1.85;
+    color: #444;
+    font-size: 1.06rem;
+    margin-bottom: 22px;
+}
+
+.aes-box {
+    background: #f4f5ff;
+    padding: 20px;
+    border-radius: 14px;
+    margin: 25px 0;
+    border-left: 5px solid #8b5cf6;
+}
+
+.back-aes {
+    display: inline-block;
+    margin-top: 30px;
+    font-weight: 600;
+    color: #6d5dfc;
+    text-decoration: none;
+}
+.back-aes:hover {
+    text-decoration: underline;
+}
+
+
+
+/* ============================================================
+   ========================= DARK MODE =========================
+   ============================================================ */
+
+.dark-mode {
+    background: #111827 !important;
+    color: #e5e7eb !important;
+}
+
+.dark-mode .aes-title,
+.dark-mode h1, .dark-mode h2, .dark-mode h3 {
+    color: #ffffff !important;
+}
+
+.dark-mode p, .dark-mode label {
+    color: #cdd5df !important;
+}
+
+.dark-mode .card,
+.dark-mode .edu-card-clean,
+.dark-mode .aes-box {
+    background: #1f2937 !important;
+    color: #e5e7eb !important;
+}
+
+.dark-mode .navbar::after {
+    background: #111827 !important;
+}
